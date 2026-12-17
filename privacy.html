@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>词剪 CutWord 隐私政策 / Privacy Policy</title>
+  <link rel="canonical" href="https://cutword.matrixloom.com/privacy" />
+  <style>
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; background: #0c0e16; color: #f3f5fa; line-height: 1.75; }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 48px 24px; }
+    h1, h2 { color: #ffffff; }
+    .muted { color: #98a2b3; font-size: 14px; }
+    a { color: #3bf7a8; }
+    hr { border: none; border-top: 1px solid rgba(255,255,255,0.12); margin: 36px 0; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>词剪（CutWord）隐私政策</h1>
+    <p class="muted">生效日期：2026 年 12 月 · 开发者：MatrixLoom (<a href="https://cutword.matrixloom.com/">cutword.matrixloom.com</a>)</p>
+
+    <h2>1. 纯本地数据处理原则</h2>
+    <p>词剪（CutWord）是一款纯本地离线运行的口播视频剪辑与字幕精校工具。您导入的所有视频、音频文件、生成的逐字文稿、剪辑工程（.cutword）以及导出的成片和字幕文件均 100% 存储在您的本地设备中，<strong>绝不会自动上传至 MatrixLoom 或任何第三方服务器</strong>。</p>
+
+    <h2>2. 网络访问用途说明</h2>
+    <ul>
+      <li><strong>离线语音模型下载</strong>：当您在设置中主动点击下载开源离线语音模型（如 SenseVoice-Small INT8）时，应用仅从公开静态镜像源（HuggingFace / HF-Mirror）按需下载模型权重文件至本机 <code>Application Support</code> 目录，不附带任何个人身份信息。</li>
+      <li><strong>Apple StoreKit 2 购买校验</strong>：内购及恢复购买完全通过 Apple 官方 StoreKit 2 接口完成，我们不收集或存储您的支付信息。</li>
+      <li><strong>可选自带 API Key（BYOK）AI 精校</strong>：该功能默认关闭。仅支持 HTTPS 接口（本机调试除外）。您的 API Key 按归一化端点（含路径与查询参数）独立加密保存于本机 macOS Keychain，各端点的首次外发授权记录保存于本机 UserDefaults。仅当您主动填入第三方 OpenAI 兼容端点并针对该接收方完成明确确认后手动触发，应用才会向您配置的接收方发送词元 UUID、纯文本字幕、模型名称与精校指令，绝不发送任何视频、音频或媒体附件；切换服务商或清空密钥时自动隔离凭证并要求重新确认。</li>
+    </ul>
+
+    <h2>3. 权限说明</h2>
+    <ul>
+      <li><strong>用户选定文件访问与安全书签</strong>：仅用于读取您主动选择或拖入的视频文件，以及保存您指定的导出成片与工程文件。</li>
+      <li><strong>系统端侧语音识别权限（可选）</strong>：仅当您主动选择「Apple 端侧系统语音识别」引擎时请求，并<strong>严格强制仅在端侧离线执行</strong>；若系统当前语言不支持端侧离线识别，应用将立即阻断并引导下载本地 SenseVoice 离线模型，绝不回退至云端识别。</li>
+    </ul>
+
+    <h2>4. 联系我们</h2>
+    <p>如对本隐私政策有任何疑问，请通过邮件联系：<a href="mailto:support@matrixloom.com">support@matrixloom.com</a></p>
+
+    <hr />
+
+    <h1>CutWord Privacy Policy</h1>
+    <p class="muted">Effective Date: December 2026 · Developer: MatrixLoom (<a href="https://cutword.matrixloom.com/">cutword.matrixloom.com</a>)</p>
+    <p>CutWord processes all video, audio, transcript, and subtitle files <strong>100% locally on your Mac</strong>. We do not upload your media files, run analytics trackers, or collect personal data.</p>
+    <p>When using Apple On-Device Speech Recognition, CutWord strictly enforces on-device execution and blocks recognition if on-device support is unavailable for the chosen language, guiding you to download the local SenseVoice offline model instead.</p>
+    <p>Network access is strictly limited to: (1) user-initiated downloads of open-source offline speech model weights into Application Support, (2) Apple StoreKit 2 purchase verification, and (3) optional user-configured HTTPS BYOK text proofreading endpoints (disabled by default; API keys are stored per normalized endpoint—including query parameters—in macOS Keychain, and per-endpoint consent preferences are stored locally in UserDefaults; requests send only token UUIDs, plain-text transcript words, the model name, and proofreading instructions—never video or audio media—and only after explicit confirmation naming the recipient endpoint).</p>
+    <p>Questions? Contact us at <a href="mailto:support@matrixloom.com">support@matrixloom.com</a>.</p>
+    <p><a href="/">← 返回首页 Home</a> · <a href="/terms">使用条款 Terms</a> · <a href="/support">技术支持 Support</a></p>
+  </div>
+</body>
+</html>
